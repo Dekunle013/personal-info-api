@@ -1,0 +1,56 @@
+[
+  {
+    "id": 0,
+    "name": "Adekunle Anifowose",
+    "age": 27,
+    "location": "Ibadan",
+    "hobbies": "Coding, Tailoring, Workout",
+    "favoriteFood": "Pasta",
+    "tribalMark": false
+  },
+  {
+    "id": 1,
+    "name": "Ahmed Adeleke",
+    "age": 27,
+    "location": "Lagos",
+    "hobbies": "Singing, Netflix",
+    "favoriteFood": "Fried Rice",
+    "tribalMark": true
+  },
+  {
+    "id": 2,
+    "name": "Tobi Isamotu",
+    "age": 22,
+    "location": "Osun",
+    "hobbies": "Netflix",
+    "favoriteFood": "Yam and Egg",
+    "tribalMark": false
+  },
+  {
+    "id": 3,
+    "name": "Fatima Isamotu",
+    "age": 50,
+    "location": "Lagos",
+    "hobbies": "Singing, Reading",
+    "favoriteFood": "Beans and plantain",
+    "tribalMark": true
+  },
+  {
+    "id": 4,
+    "name": "Simisola Olanrewaju",
+    "age": 24,
+    "location": "Lagos",
+    "hobbies": "Dancing, Netflix",
+    "favoriteFood": "Moi Moi",
+    "tribalMark": false
+  },
+  {
+    "id": 5,
+    "name": "Bewaji Oladunjoye",
+    "age": 27,
+    "location": "Lagos",
+    "hobbies": "Netflix, Cooking",
+    "favoriteFood": "Jollof Rice",
+    "tribalMark": false
+  }
+]
